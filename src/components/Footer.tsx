@@ -1,0 +1,65 @@
+"use client";
+
+import { useSyncExternalStore } from "react";
+import { portfolioConfig } from "@/data/portfolio";
+import { isPlaceholderValue } from "@/lib/validation";
+import { LocalTime } from "./LocalTime";
+
+const emptySubscribe = () => () => {};
+
+export function Footer() {
+  const { brand, socials } = portfolioConfig;
+  const year = useSyncExternalStore(
+    emptySubscribe,
+    () => String(new Date().getFullYear()),
+    () => "2026"
+  );
+
+  return (
+    <footer className="border-t border-[var(--border)] py-10">
+      <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-6 px-4 sm:flex-row sm:items-center sm:px-6 lg:px-8">
+        <div>
+          <p className="text-sm font-semibold text-[var(--text)]">
+            {brand.fullName}
+          </p>
+          <p className="mt-0.5 text-xs text-[var(--muted)]">
+            {brand.footerTagline}
+          </p>
+        </div>
+
+        <div className="flex flex-wrap items-center gap-5 text-xs text-[var(--muted)]">
+          <LocalTime prefix="Mysuru · " />
+          {!isPlaceholderValue(socials.github) ? (
+            <a
+              href={socials.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="transition-colors hover:text-[var(--text)]"
+            >
+              GitHub
+            </a>
+          ) : null}
+          {!isPlaceholderValue(socials.linkedin) ? (
+            <a
+              href={socials.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="transition-colors hover:text-[var(--text)]"
+            >
+              LinkedIn
+            </a>
+          ) : null}
+          {!isPlaceholderValue(socials.email) ? (
+            <a
+              href={`mailto:${socials.email}`}
+              className="transition-colors hover:text-[var(--text)]"
+            >
+              Email
+            </a>
+          ) : null}
+          <span suppressHydrationWarning>© {year}</span>
+        </div>
+      </div>
+    </footer>
+  );
+}
