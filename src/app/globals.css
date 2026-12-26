@@ -85,12 +85,30 @@ body {
 /* Subtle architectural grid faded smoothly into the background */
 .bg-arch-grid {
   background-image:
+    radial-gradient(circle at 1px 1px, var(--border-strong) 0.9px, transparent 0),
     linear-gradient(to right, var(--border) 1px, transparent 1px),
     linear-gradient(to bottom, var(--border) 1px, transparent 1px);
-  background-size: 64px 64px;
-  opacity: 0.38;
-  mask-image: radial-gradient(ellipse 85% 65% at 50% 0%, #000 18%, transparent 78%);
-  -webkit-mask-image: radial-gradient(ellipse 85% 65% at 50% 0%, #000 18%, transparent 78%);
+  background-size: 64px 64px, 64px 64px, 64px 64px;
+  opacity: 0.42;
+  mask-image: radial-gradient(ellipse 90% 72% at 50% 8%, #000 22%, transparent 82%);
+  -webkit-mask-image: radial-gradient(ellipse 90% 72% at 50% 8%, #000 22%, transparent 82%);
+}
+
+/* Soft edge vignette keeping the central reading column crisp */
+[data-theme="dark"] .ambient-vignette {
+  background: radial-gradient(
+    ellipse 88% 82% at 50% 45%,
+    transparent 52%,
+    rgba(10, 10, 12, 0.58) 100%
+  );
+}
+
+[data-theme="light"] .ambient-vignette {
+  background: radial-gradient(
+    ellipse 88% 82% at 50% 45%,
+    transparent 58%,
+    rgba(250, 250, 250, 0.62) 100%
+  );
 }
 
 /* Slow, refined horizon light sweep (monochrome + subtle cobalt tint) */
@@ -199,6 +217,7 @@ body {
   canvas,
   .bg-arch-grid,
   .ambient-sweep,
+  .ambient-vignette,
   [aria-label="Back to top"],
   button,
   form,
