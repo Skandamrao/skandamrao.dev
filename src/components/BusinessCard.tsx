@@ -325,7 +325,11 @@ export function BusinessCard({ vcardData }: BusinessCardProps) {
                     <div className="relative flex items-end justify-between gap-4 border-t border-white/10 px-1 pt-3 font-mono text-[10px]">
                       <div className="space-y-0.5">
                         <p className="text-[#f4f4f5]">{socials.email}</p>
-                        <p className="text-[#a1a1aa]">{socials.phone}</p>
+                        {socials.phone ? (
+                          <p className="text-[#a1a1aa]">{socials.phone}</p>
+                        ) : (
+                          <p className="text-[#a1a1aa]">github.com/Skandamrao</p>
+                        )}
                       </div>
                       <div className="text-right leading-tight">
                         <p className="text-[#d4d4d8] uppercase tracking-wider">

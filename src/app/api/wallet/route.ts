@@ -109,11 +109,9 @@ export async function GET() {
           header: "Email",
           body: socials.email,
         },
-        {
-          id: "phone",
-          header: "Phone",
-          body: socials.phone,
-        },
+        ...(socials.phone.trim()
+          ? [{ id: "phone", header: "Phone", body: socials.phone }]
+          : []),
         {
           id: "location",
           header: "Based in",

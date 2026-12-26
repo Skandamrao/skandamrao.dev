@@ -56,7 +56,8 @@ export const portfolioConfig: PortfolioConfig = {
 
   socials: {
     email: "skandamrao2000@gmail.com",
-    phone: "+91 80739 43423",
+    // Removed for privacy — leave empty unless you intentionally want it public.
+    phone: "",
     // Replace these placeholders with your actual profile URLs when ready.
     github: "https://github.com/Skandamrao",
     linkedin: "https://www.linkedin.com/in/skandamrao/",
