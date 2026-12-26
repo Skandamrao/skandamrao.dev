@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 import { ArrowUpRight, CreditCard, Download, Mail } from "lucide-react";
 import { portfolioConfig } from "@/data/portfolio";
-import { isPlaceholderValue } from "@/lib/validation";
+import { buildGmailComposeHref, isPlaceholderValue } from "@/lib/validation";
 import { AbbLogo } from "./AbbLogo";
 import { LocalTime } from "./LocalTime";
 import { GitHubIcon, LinkedInIcon } from "./SocialIcons";
@@ -129,7 +129,9 @@ export function Hero({ hasResume }: HeroProps) {
               ) : null}
               {!emailPlaceholder ? (
                 <a
-                  href={`mailto:${socials.email}`}
+                  href={buildGmailComposeHref(socials.email)}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 transition-colors hover:text-[var(--text)]"
                 >
                   <Mail className="h-4 w-4" aria-hidden="true" />

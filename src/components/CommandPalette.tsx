@@ -13,7 +13,7 @@ import {
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { portfolioConfig } from "@/data/portfolio";
-import { isPlaceholderValue } from "@/lib/validation";
+import { buildGmailComposeHref, isPlaceholderValue } from "@/lib/validation";
 import { GitHubIcon, LinkedInIcon } from "./SocialIcons";
 
 interface CommandPaletteProps {
@@ -145,6 +145,20 @@ export function CommandPalette({ hasResume }: CommandPaletteProps) {
             // ignore
           }
           window.dispatchEvent(new Event("smr-theme-change"));
+        }),
+      },
+      {
+        id: "act-compose-email",
+        label: "Compose Email (Gmail)",
+        group: "Actions",
+        hint: "Mail",
+        icon: "arrow",
+        onSelect: closeAnd(() => {
+          window.open(
+            buildGmailComposeHref(portfolioConfig.socials.email),
+            "_blank",
+            "noopener,noreferrer"
+          );
         }),
       },
       {

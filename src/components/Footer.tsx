@@ -2,7 +2,7 @@
 
 import { useSyncExternalStore } from "react";
 import { portfolioConfig } from "@/data/portfolio";
-import { isPlaceholderValue } from "@/lib/validation";
+import { buildGmailComposeHref, isPlaceholderValue } from "@/lib/validation";
 import { LocalTime } from "./LocalTime";
 
 const emptySubscribe = () => () => {};
@@ -64,7 +64,9 @@ export function Footer() {
           ) : null}
           {!isPlaceholderValue(socials.email) ? (
             <a
-              href={`mailto:${socials.email}`}
+              href={buildGmailComposeHref(socials.email)}
+              target="_blank"
+              rel="noopener noreferrer"
               className="transition-colors hover:text-[var(--text)]"
             >
               Email

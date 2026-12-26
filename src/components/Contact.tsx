@@ -5,6 +5,7 @@ import { AlertCircle, Check, CheckCircle2, Copy, Loader2, Mail, Send } from "luc
 import { useState, type FormEvent } from "react";
 import { portfolioConfig } from "@/data/portfolio";
 import {
+  buildGmailComposeHref,
   buildMailtoHref,
   contactFormSchema,
   isPlaceholderValue,
@@ -118,10 +119,9 @@ export function Contact() {
     }
   };
 
-  const mailtoHref = buildMailtoHref(
-    emailPlaceholder ? "recipient@example.com" : socials.email,
-    values
-  );
+  const targetEmail = emailPlaceholder ? "recipient@example.com" : socials.email;
+  const gmailComposeHref = buildGmailComposeHref(targetEmail, values);
+  const mailtoHref = buildMailtoHref(targetEmail, values);
 
   return (
     <section id="contact" className="py-16 sm:py-24">
@@ -142,7 +142,9 @@ export function Contact() {
                 </dt>
                 <dd className="flex min-w-0 items-center gap-2">
                   <a
-                    href={`mailto:${socials.email}`}
+                    href={gmailComposeHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="truncate font-medium text-[var(--text)] hover:text-[var(--accent-2)]"
                   >
                     {socials.email}
@@ -393,13 +395,23 @@ export function Contact() {
                 className="mt-4 space-y-2.5 rounded-md border border-[var(--border-strong)] bg-[var(--surface-2)] p-3.5 text-xs text-[var(--text)]"
               >
                 <p>{submitState.message}</p>
-                <a
-                  href={mailtoHref}
-                  className="inline-flex items-center gap-1.5 rounded-md bg-[var(--cta-bg)] px-3 py-1.5 text-xs font-medium text-[var(--cta-text)]"
-                >
-                  <Mail className="h-3.5 w-3.5" aria-hidden="true" />
-                  Open in Email Client
-                </a>
+                <div className="flex flex-wrap items-center gap-3">
+                  <a
+                    href={gmailComposeHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 rounded-md bg-[var(--cta-bg)] px-3 py-1.5 text-xs font-medium text-[var(--cta-text)]"
+                  >
+                    <Mail className="h-3.5 w-3.5" aria-hidden="true" />
+                    Compose in Gmail
+                  </a>
+                  <a
+                    href={mailtoHref}
+                    className="text-xs text-[var(--muted)] underline-offset-4 hover:text-[var(--text)] hover:underline"
+                  >
+                    or default mail app
+                  </a>
+                </div>
               </div>
             ) : null}
 
@@ -424,10 +436,12 @@ export function Contact() {
 
               {!emailPlaceholder ? (
                 <a
-                  href={mailtoHref}
+                  href={gmailComposeHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="text-xs text-[var(--muted)] underline-offset-4 hover:text-[var(--text)] hover:underline"
                 >
-                  Or email directly
+                  Or compose in Gmail
                 </a>
               ) : null}
             </div>

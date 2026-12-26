@@ -38,18 +38,47 @@ export function escapeHtml(input: string): string {
 
 export function buildMailtoHref(
   recipientEmail: string,
-  values: Partial<Pick<ContactFormValues, "fullName" | "email" | "subject" | "message">>
+  values?: Partial<Pick<ContactFormValues, "fullName" | "email" | "subject" | "message">>
 ): string {
   const safeEmail = recipientEmail.trim();
-  const subject = encodeURIComponent(values.subject || "Portfolio Inquiry");
+  const subject = encodeURIComponent(values?.subject || "Portfolio Inquiry");
   const bodyLines = [
-    values.message || "",
+    values?.message || "",
     "",
-    values.fullName ? `— ${values.fullName}` : "",
-    values.email ? `Reply to: ${values.email}` : "",
+    values?.fullName ? `— ${values.fullName}` : "",
+    values?.email ? `Reply to: ${values.email}` : "",
   ].filter(Boolean);
   const body = encodeURIComponent(bodyLines.join("\n"));
   return `mailto:${safeEmail}?subject=${subject}&body=${body}`;
+}
+
+/**
+ * Opens Gmail's web compose screen directly with recipient, optional subject, and body pre-filled.
+ * Avoids broken/unconfigured desktop mail-app popups on Windows/Linux browsers.
+ */
+export function buildGmailComposeHref(
+  recipientEmail: string,
+  values?: Partial<Pick<ContactFormValues, "fullName" | "email" | "subject" | "message">>
+): string {
+  const params = new URLSearchParams({
+    view: "cm",
+    fs: "1",
+    to: recipientEmail.trim(),
+    su: values?.subject || "Portfolio Inquiry — Skanda M Rao",
+  });
+
+  const bodyLines = [
+    values?.message || "",
+    values?.message ? "" : "",
+    values?.fullName ? `— ${values.fullName}` : "",
+    values?.email ? `Reply to: ${values.email}` : "",
+  ].filter((line, i, arr) => line !== "" || (i > 0 && arr[i - 1] !== ""));
+
+  if (bodyLines.length > 0) {
+    params.set("body", bodyLines.join("\n"));
+  }
+
+  return `https://mail.google.com/mail/?${params.toString()}`;
 }
 
 export function isPlaceholderValue(value: string): boolean {
