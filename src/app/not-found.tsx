@@ -20,7 +20,7 @@ export default function NotFound() {
       </p>
       <Link
         href="/"
-        className="mt-8 inline-flex items-center gap-2 rounded-full bg-[var(--accent)] px-6 py-3 text-sm font-semibold text-white transition-opacity hover:opacity-90"
+        className="mt-8 inline-flex items-center gap-2 rounded-md bg-[var(--cta-bg)] px-6 py-3 text-sm font-medium text-[var(--cta-text)] transition-opacity hover:opacity-85"
       >
         <ArrowLeft className="h-4 w-4" aria-hidden="true" />
         Back to Portfolio

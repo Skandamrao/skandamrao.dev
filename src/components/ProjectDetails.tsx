@@ -62,7 +62,7 @@ export function ProjectDetails({ project, onClose }: ProjectDetailsProps) {
               type="button"
               onClick={onClose}
               aria-label="Close project details"
-              className="absolute top-4 right-4 z-20 inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/20 bg-[#0B1020]/75 text-white backdrop-blur-md transition-colors hover:border-[var(--accent-2)]"
+              className="absolute top-4 right-4 z-20 inline-flex h-9 w-9 items-center justify-center rounded-md border border-white/20 bg-[#0C0C0F]/80 text-white backdrop-blur-md transition-colors hover:border-[var(--accent-2)]"
             >
               <X className="h-4 w-4" aria-hidden="true" />
             </button>
@@ -177,7 +177,7 @@ export function ProjectDetails({ project, onClose }: ProjectDetailsProps) {
                     href={project.githubUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 rounded-full bg-[var(--accent)] px-5 py-2.5 text-sm font-semibold text-white transition-opacity hover:opacity-90"
+                    className="inline-flex items-center gap-2 rounded-md bg-[var(--cta-bg)] px-4 py-2.5 text-xs font-medium text-[var(--cta-text)] transition-opacity hover:opacity-85"
                   >
                     <GitHubIcon className="h-4 w-4" aria-hidden="true" />
                     GitHub Repository

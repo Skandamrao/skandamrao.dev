@@ -12,28 +12,30 @@ const siteUrl = isPlaceholderValue(rawSiteUrl)
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: dark)", color: "#0B1020" },
-    { media: "(prefers-color-scheme: light)", color: "#F7F8FC" },
+    { media: "(prefers-color-scheme: dark)", color: "#0A0A0C" },
+    { media: "(prefers-color-scheme: light)", color: "#FAFAFA" },
   ],
 };
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Skanda M Rao — AI/ML Student, Software Developer & Creative Designer",
+    default: "Skanda M Rao — AI/ML Engineer, BI Intern at ABB & Developer",
     template: "%s | Skanda M Rao",
   },
   description:
-    "Personal portfolio of Skanda M Rao, a B.Tech CSE (AI & ML) student at Maharaja Institute of Technology Mysore exploring generative AI, software development, mobile apps, creative design, and student leadership.",
+    "Personal portfolio of Skanda M Rao — B.E. CSE (AI & ML) undergraduate at MIT Mysore ('27) and Business Intelligence & Data Analytics Intern at ABB building practical AI systems, software, and interfaces.",
   keywords: [
     "Skanda M Rao",
     "Portfolio",
     "AI",
     "Machine Learning",
     "Generative AI",
-    "Software Developer",
-    "Flutter",
-    "Python",
+    "Agentic AI",
+    "Business Intelligence",
+    "ABB",
+    "FastAPI",
+    "Next.js",
     "MIT Mysore",
     "Mysuru",
   ],
@@ -46,16 +48,16 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_IN",
     url: "/",
-    title: "Skanda M Rao — AI/ML, Software Development & Creative Design",
+    title: "Skanda M Rao — AI/ML, Data Analytics & Software Engineering",
     description:
-      "Building intelligent solutions through technology, creativity, and student leadership.",
+      "B.E. CSE (AI & ML) undergraduate & BI Intern at ABB building practical AI systems, software, and interfaces.",
     siteName: "Skanda M Rao Portfolio",
   },
   twitter: {
     card: "summary_large_image",
     title: "Skanda M Rao — Portfolio",
     description:
-      "CSE (AI & ML) student passionate about artificial intelligence, software development, and creative design.",
+      "AI/ML undergraduate & BI Intern at ABB building practical AI systems, software, and interfaces.",
   },
   robots: {
     index: true,
@@ -90,13 +92,19 @@ export default function RootLayout({
     "@context": "https://schema.org",
     "@type": "Person",
     name: portfolioConfig.brand.fullName,
+    jobTitle: "Business Intelligence & Data Analytics Intern",
+    email: `mailto:${portfolioConfig.socials.email}`,
     description:
-      "Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning at Maharaja Institute of Technology Mysore.",
+      "B.E. Computer Science and Engineering (AI & ML) undergraduate at Maharaja Institute of Technology Mysore and BI & Data Analytics Intern at ABB.",
     homeLocation: {
       "@type": "Place",
       name: portfolioConfig.location,
     },
-    affiliation: {
+    worksFor: {
+      "@type": "Organization",
+      name: "ABB",
+    },
+    alumniOf: {
       "@type": "CollegeOrUniversity",
       name: portfolioConfig.about.education.institution,
     },
@@ -129,7 +137,7 @@ export default function RootLayout({
       <body className="min-h-screen antialiased">
         <a
           href="#main-content"
-          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-lg focus:bg-[var(--accent)] focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[80] focus:rounded-md focus:bg-[var(--cta-bg)] focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-[var(--cta-text)]"
         >
           Skip to main content
         </a>

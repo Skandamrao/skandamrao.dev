@@ -57,7 +57,7 @@ export function SectionTransition() {
       if (!anchor) return;
 
       const href = anchor.getAttribute("href");
-      if (!href || href === "#") return;
+      if (!href || href === "#" || href === "#main-content") return;
       const sectionId = href.slice(1);
       if (!document.getElementById(sectionId)) return;
 

@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowUpRight, Download, Mail } from "lucide-react";
+import { ArrowUpRight, CreditCard, Download, Mail } from "lucide-react";
 import { portfolioConfig } from "@/data/portfolio";
 import { isPlaceholderValue } from "@/lib/validation";
 import { AbbLogo } from "./AbbLogo";
@@ -76,6 +76,14 @@ export function Hero({ hasResume }: HeroProps) {
                 className="inline-flex items-center gap-1.5 rounded-md border border-[var(--border-strong)] bg-[var(--surface)] px-5 py-2.5 text-sm font-medium text-[var(--text)] transition-colors hover:bg-[var(--surface-2)]"
               >
                 Get in touch
+              </a>
+
+              <a
+                href="#business-card"
+                className="inline-flex items-center gap-1.5 px-3 py-2.5 text-sm font-medium text-[var(--muted)] transition-colors hover:text-[var(--text)]"
+              >
+                <CreditCard className="h-4 w-4" aria-hidden="true" />
+                Digital Card
               </a>
 
               {hasResume ? (

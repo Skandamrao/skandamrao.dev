@@ -11,8 +11,13 @@ const NAV_ITEMS = [
   { id: "skills", label: "Skills" },
   { id: "projects", label: "Work" },
   { id: "experience", label: "Experience" },
-  { id: "activities", label: "Leadership" },
+  { id: "gallery", label: "Gallery" },
   { id: "contact", label: "Contact" },
+] as const;
+
+const MOBILE_EXTRA_ITEMS = [
+  { id: "activities", label: "Leadership" },
+  { id: "business-card", label: "Digital Card" },
 ] as const;
 
 interface NavbarProps {
@@ -178,7 +183,7 @@ export function Navbar({ hasResume }: NavbarProps) {
             className="overflow-hidden border-b border-[var(--border)] bg-[var(--surface)] lg:hidden"
           >
             <div className="mx-auto flex max-w-6xl flex-col px-4 py-3 sm:px-6">
-              {NAV_ITEMS.map((item) => (
+              {[...NAV_ITEMS, ...MOBILE_EXTRA_ITEMS].map((item) => (
                 <a
                   key={item.id}
                   href={`#${item.id}`}
@@ -191,6 +196,17 @@ export function Navbar({ hasResume }: NavbarProps) {
                   {item.label}
                 </a>
               ))}
+              <button
+                type="button"
+                onClick={() => {
+                  setMobileOpen(false);
+                  window.dispatchEvent(new Event("smr-open-cmdk"));
+                }}
+                className="mt-3 inline-flex w-full items-center justify-center gap-2 rounded-md border border-[var(--border-strong)] px-4 py-2 text-xs font-medium text-[var(--text)]"
+              >
+                <Search className="h-3.5 w-3.5" aria-hidden="true" />
+                Quick Search
+              </button>
               <a
                 href={hasResume ? portfolioConfig.resume.publicPath : "#resume"}
                 download={hasResume ? portfolioConfig.resume.fileName : undefined}

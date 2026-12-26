@@ -28,6 +28,19 @@ export function Footer() {
         </div>
 
         <div className="flex flex-wrap items-center gap-5 text-xs text-[var(--muted)]">
+          <a href="#about" className="transition-colors hover:text-[var(--text)]">
+            About
+          </a>
+          <a href="#projects" className="transition-colors hover:text-[var(--text)]">
+            Work
+          </a>
+          <a href="#gallery" className="transition-colors hover:text-[var(--text)]">
+            Gallery
+          </a>
+          <a href="#business-card" className="transition-colors hover:text-[var(--text)]">
+            Card
+          </a>
+          <span className="hidden h-3 w-px bg-[var(--border-strong)] sm:inline-block" aria-hidden="true" />
           <LocalTime prefix="Mysuru · " />
           {!isPlaceholderValue(socials.github) ? (
             <a
