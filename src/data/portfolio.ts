@@ -14,7 +14,7 @@ export const portfolioConfig: PortfolioConfig = {
 
   hero: {
     greeting: "Hi, I'm Skanda M Rao.",
-    headline: "Building Intelligent Solutions Through Technology & Creativity.",
+    headline: "AI systems, analytics & full-stack software.",
     rotatingRoles: [
       "AI & Machine Learning Engineer",
       "Generative & Agentic AI Builder",
@@ -23,7 +23,7 @@ export const portfolioConfig: PortfolioConfig = {
       "Technical Speaker & Student Leader",
     ],
     description:
-      "Computer Science undergraduate specializing in AI & ML, building practical solutions with Python, Generative AI, Agentic AI, NLP, and LLMs—from conversational AI and RAG workflows to full-stack intelligent systems.",
+      "Computer Science undergraduate (AI & ML) at MIT Mysore and BI Intern at ABB. I build applied GenAI tools, multi-agent backends, dashboards, and clean web interfaces.",
     currentFocus: "BI & Data Analytics Intern at ABB · Building AI Systems",
     showAvailabilityBadge: true,
     // Add your photo at public/images/profile.jpg and set "/images/profile.jpg" below.
@@ -32,7 +32,7 @@ export const portfolioConfig: PortfolioConfig = {
 
   about: {
     whoIAm:
-      "I am a Computer Science undergraduate specializing in Artificial Intelligence and Machine Learning at Maharaja Institute of Technology, Mysore (2023–2027). With hands-on experience across conversational AI, RAG-based applications, agentic workflows, BI analytics, and full-stack development, I enjoy solving real-world problems and building systems that create impact beyond the classroom.",
+      "Final-year-track Computer Science student in AI & ML at Maharaja Institute of Technology, Mysore (2023–2027), currently interning in Business Intelligence & Data Analytics at ABB. Across five internships, hackathons, and university workshops, I've focused on building LLM apps, agentic backends, dashboards, and interfaces that hold up under real use.",
     whatIDo: [
       "Build Generative AI, Agentic AI, RAG, and LLM-powered applications.",
       "Develop full-stack web apps using React, Next.js, TypeScript, and FastAPI.",
@@ -41,7 +41,7 @@ export const portfolioConfig: PortfolioConfig = {
       "Deliver hands-on sessions on AI tools, Git/GitHub, and modern workflows.",
     ],
     whatDrivesMe:
-      "A passion for solving real-world problems with AI, exploring emerging technologies, mentoring peers through workshops and open source, and transforming ideas into thoughtful, practical systems.",
+      "I care about work that actually ships and solves a concrete problem—whether that is an offline-first AI learning platform, a clean KPI dashboard, or a hands-on workshop helping students deploy their first app.",
     education: {
       degree: "B.E. – Computer Science and Engineering",
       specialization: "Artificial Intelligence and Machine Learning",
@@ -241,7 +241,7 @@ export const portfolioConfig: PortfolioConfig = {
       fullDescription:
         "Developed an AI-powered tourism assistant for Mysuru featuring multilingual Gemini-based conversations and real-time weather information. Built interactive modules for tourist destinations, restaurants, and emergency helplines using React, Express, SQLite, and Tailwind CSS.",
       problemOrPurpose:
-        "Makes discovering local culture, dining, weather, and essential safety information in Mysuru seamless for diverse visitors.",
+        "Brings local destinations, dining, live weather, and emergency helplines into one fast interface for Mysuru visitors.",
       tags: ["React", "TypeScript", "Express", "Gemini AI", "SQLite", "Tailwind CSS"],
       visualVariant: "nammy",
       screenshots: [],
@@ -568,8 +568,8 @@ export const portfolioConfig: PortfolioConfig = {
   gallery: [],
 
   contact: {
-    headline: "Let's Build Something Meaningful Together.",
+    headline: "Let's work together.",
     description:
-      "Have an idea, project, internship, collaboration opportunity, or simply want to connect? I'd be happy to hear from you.",
+      "Open to software, AI/ML, and analytics opportunities, project collaborations, and speaking invitations. Send a message or reach out directly via email.",
   },
 };

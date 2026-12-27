@@ -4,7 +4,6 @@ import { AnimatePresence, motion } from "framer-motion";
 import {
   ChevronLeft,
   ChevronRight,
-  FolderPlus,
   LayoutGrid,
   MoveHorizontal,
   Pause,
@@ -498,27 +497,13 @@ export function GallerySection({ items }: GallerySectionProps) {
           </div>
 
           <div className="mx-auto mt-6 max-w-6xl px-4 sm:px-6 lg:px-8">
-            <div className="flex flex-wrap items-center justify-between gap-3 rounded-lg border border-[var(--border)] bg-[var(--surface)]/80 px-4 py-3 text-xs text-[var(--muted)]">
-              <p className="inline-flex items-center gap-2">
-                <FolderPlus className="h-3.5 w-3.5 shrink-0 text-[var(--accent-2)]" aria-hidden="true" />
-                {hasPhotos ? (
-                  <span>
-                    Showing <strong className="text-[var(--text)]">{totalCards}</strong> photos from{" "}
-                    <code className="font-mono text-[var(--text)]">public/gallery/</code> — click any photo for full-screen view.
-                  </span>
-                ) : (
-                  <span>
-                    Drop photos into{" "}
-                    <code className="rounded bg-[var(--surface-2)] px-1.5 py-0.5 font-mono text-[11px] text-[var(--text)]">
-                      public/gallery/
-                    </code>{" "}
-                    — these frames automatically turn into your real full-color photo gallery.
-                  </span>
-                )}
-              </p>
-              <span className="font-mono text-[10px] tracking-wider uppercase">
-                ← / → to browse
+            <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[var(--border)] pt-4 font-mono text-[11px] text-[var(--muted)]">
+              <span>
+                {hasPhotos
+                  ? `${totalCards} archived moments · Click any frame to expand`
+                  : "06 documented milestones · 2024–2026"}
               </span>
+              <span className="tracking-wider uppercase">← / → to browse</span>
             </div>
           </div>
         </div>

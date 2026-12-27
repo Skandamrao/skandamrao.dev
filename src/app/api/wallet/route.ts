@@ -42,7 +42,7 @@ export async function GET() {
         ok: false,
         configured: false,
         error:
-          "Google Wallet signing credentials are not configured on this server yet. Add GOOGLE_WALLET_ISSUER_ID, GOOGLE_WALLET_CLIENT_EMAIL, and GOOGLE_WALLET_PRIVATE_KEY to enable one-tap Google Wallet saves. Meanwhile, you can save the contact card directly (.vcf).",
+          "Google Wallet passes aren't enabled on this deployment yet. Save the contact card (.vcf) or scan the QR code instead.",
       },
       { status: 503 }
     );

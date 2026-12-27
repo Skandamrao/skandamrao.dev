@@ -5,6 +5,32 @@ import { portfolioConfig } from "@/data/portfolio";
 import { AbbLogo } from "./AbbLogo";
 import { SectionHeading } from "./SectionHeading";
 
+const LOGO_ASSETS: Record<
+  string,
+  { src: string; alt: string; imgClass: string }
+> = {
+  "skillbit-technologies": {
+    src: "/images/skillbit-logo.png",
+    alt: "Skillbit Technologies",
+    imgClass: "max-h-12 w-auto max-w-full",
+  },
+  "snestron-systems": {
+    src: "/images/snestron-logo.png",
+    alt: "Snestron Systems Private Limited",
+    imgClass: "max-h-13 w-auto max-w-full",
+  },
+  "prodigy-infotech": {
+    src: "/images/prodigy-logo.png",
+    alt: "Prodigy InfoTech",
+    imgClass: "max-h-14 w-auto max-w-full",
+  },
+  "runshaw-technologies": {
+    src: "/images/runshaw-logo.png",
+    alt: "RunShaw Technologies Pvt. Ltd.",
+    imgClass: "max-h-10 w-full object-contain",
+  },
+};
+
 export function Experience() {
   return (
     <section id="experience" className="py-16 sm:py-24">
@@ -18,6 +44,8 @@ export function Experience() {
         <div className="mt-10 divide-y divide-[var(--border)] border-y border-[var(--border)]">
           {portfolioConfig.experience.map((item, index) => {
             const isCurrent = item.period.toLowerCase().includes("present");
+            const logoAsset = LOGO_ASSETS[item.id];
+
             return (
               <motion.article
                 key={item.id}
@@ -25,7 +53,7 @@ export function Experience() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: "some" }}
                 transition={{ duration: 0.3, delay: index * 0.04 }}
-                className="grid gap-4 py-7 md:grid-cols-12 md:gap-8"
+                className="grid gap-5 py-8 md:grid-cols-12 md:items-start md:gap-8"
               >
                 <div className="md:col-span-3">
                   <p className="inline-flex items-center gap-2 font-mono text-xs text-[var(--muted)]">
@@ -37,15 +65,28 @@ export function Experience() {
                     ) : null}
                     {item.period}
                   </p>
-                  {item.id === "abb" ? (
-                    <div className="mt-2">
-                      <AbbLogo className="h-4 w-auto" />
-                    </div>
-                  ) : (
-                    <p className="mt-1 text-xs text-[var(--muted)]/80">
-                      {item.organization}
-                    </p>
-                  )}
+
+                  {/* Consistent crisp logo plate for clear figure-ground contrast */}
+                  <div className="mt-3 flex h-[72px] w-full max-w-[216px] items-center justify-center rounded-lg border border-[var(--border-strong)] bg-[var(--surface)] px-4 py-2.5 shadow-xs">
+                    {item.id === "abb" ? (
+                      <AbbLogo className="h-8 w-auto" />
+                    ) : logoAsset ? (
+                      /* eslint-disable-next-line @next/next/no-img-element */
+                      <img
+                        src={logoAsset.src}
+                        alt={logoAsset.alt}
+                        className={`logo-adaptive object-contain ${logoAsset.imgClass}`}
+                      />
+                    ) : (
+                      <span className="text-center text-xs font-semibold text-[var(--text)]">
+                        {item.organization}
+                      </span>
+                    )}
+                  </div>
+
+                  <p className="mt-2 text-xs font-medium text-[var(--muted)]">
+                    {item.organization}
+                  </p>
                 </div>
 
                 <div className="md:col-span-9">

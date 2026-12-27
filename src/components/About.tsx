@@ -66,8 +66,8 @@ export function About() {
             className="lg:col-span-8"
           >
             <p className="text-xl font-medium leading-snug tracking-[-0.025em] text-[var(--text)] sm:text-2xl">
-              Turning curiosity in artificial intelligence into practical software,
-              clear analytics, and experiences built for real people.
+              I build AI applications, analytics pipelines, and interfaces meant
+              to be used—not just demoed.
             </p>
             <p className="mt-4 text-sm leading-relaxed text-[var(--muted)] sm:text-[15px]">
               {about.whoIAm}

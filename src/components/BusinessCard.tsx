@@ -95,7 +95,7 @@ export function BusinessCard({ vcardData }: BusinessCardProps) {
 
       setWalletNotice(
         data.error ||
-          "Google Wallet is ready on the server but needs your free Issuer ID & Service Account keys to sign passes. Use Save to Contacts (.vcf) right next to it anytime."
+          "Google Wallet passes aren't enabled on this deployment yet. Save the contact card (.vcf) or scan the QR code to add me immediately."
       );
     } catch {
       setWalletNotice(

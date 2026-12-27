@@ -82,6 +82,17 @@ body {
   background-color: var(--border);
 }
 
+/* High-contrast theme-adaptive company wordmarks */
+[data-theme="dark"] .logo-adaptive {
+  filter: brightness(1.05);
+  opacity: 1;
+}
+
+[data-theme="light"] .logo-adaptive {
+  filter: brightness(0);
+  opacity: 0.95;
+}
+
 /* Subtle architectural grid faded smoothly into the background */
 .bg-arch-grid {
   background-image:

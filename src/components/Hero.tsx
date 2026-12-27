@@ -42,9 +42,12 @@ export function Hero({ hasResume }: HeroProps) {
               initial={{ opacity: 0, y: 14 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.4, delay: 0.05 }}
-              className="mt-5 text-4xl font-semibold tracking-[-0.04em] text-[var(--text)] sm:text-5xl lg:text-[3.5rem] lg:leading-[1.08]"
+              className="mt-5 text-4xl font-semibold tracking-[-0.04em] text-[var(--text)] sm:text-5xl lg:text-[3.75rem] lg:leading-[1.06]"
             >
-              {brand.fullName} — building practical AI systems, software, and interfaces.
+              {brand.fullName}
+              <span className="mt-1.5 block text-[var(--muted)]">
+                AI systems, analytics &amp; software.
+              </span>
             </motion.h1>
 
             <motion.p
