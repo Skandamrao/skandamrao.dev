@@ -5,7 +5,6 @@ import { Search, X } from "lucide-react";
 import { useMemo, useState } from "react";
 import { portfolioConfig } from "@/data/portfolio";
 import type { ProjectCategory, ProjectItem } from "@/types/portfolio";
-import { GitHubRepos } from "./GitHubRepos";
 import { ProjectCard } from "./ProjectCard";
 import { ProjectDetails } from "./ProjectDetails";
 import { SectionHeading } from "./SectionHeading";
@@ -143,8 +142,6 @@ export function Projects() {
             </button>
           </div>
         ) : null}
-
-        <GitHubRepos />
       </div>
 
       <ProjectDetails

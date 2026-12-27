@@ -122,7 +122,6 @@ These are the locked, authoritative color tokens defined in `src/app/globals.css
   - Category filter tabs + live keyword/stack search + result counter + reset button.
   - Bespoke monochrome blueprint SVG artwork (`ProjectArtwork.tsx`).
   - Dual exploration: **Quick View** modal *and* **11 statically generated case-study pages** (`/projects/[slug]`) with prev/next navigation and shareable SEO metadata.
-  - **Live from GitHub (`GitHubRepos.tsx`)**: Progressive fetch from `api.github.com/users/Skandamrao/repos` showing recent non-fork public repositories, languages, and star counts (degrades silently if offline/rate-limited).
 - **04 / Experience (`Experience.tsx`)**: Tabular hairline-separated ledger covering all 5 internships (*ABB*, *Skillbit Technologies*, *Snestron Systems Pvt. Ltd.*, *Prodigy InfoTech*, *RunShaw Technologies Pvt. Ltd.*) with a live green indicator and **ABB** wordmark on the current role (`Nov 2026 – Present`).
 - **05 / Leadership & Speaking (`Activities.tsx`)**: Highlights **InnovateX**, **COSMIC 1.0 & 4.0**, **Mandya University AI Tools Workshop (750+ BCA/B.Sc. & 1,500+ engineering students)**, **ARGHYA 1.0 & 2.0**, **Git/GitHub & Vercel workshops**, and **Open Source Connect India 2025**.
 - **06 / Recognition & Credentials (`Certifications.tsx`)**: Achievements ledger (*1st Prize Innovotsava 2026*, *3rd Place AUTOWN'25 BITS Pilani Hyderabad*, *Runner-Up SPARKVERSE+ 2026*, *Letter of Appreciation*, *7th Place ML Quiz*) + 5 certifications (*3 Anthropic*, *Deloitte Forage*, *AI for Techies*).
@@ -185,7 +184,6 @@ Skanda Portfolio/
 │   │   ├── Experience.tsx
 │   │   ├── Footer.tsx
 │   │   ├── GallerySection.tsx         # Auto-scrolling gallery + arrows + lightbox
-│   │   ├── GitHubRepos.tsx            # Live public repos from GitHub API
 │   │   ├── Hero.tsx
 │   │   ├── LocalTime.tsx              # Live Mysuru (IST) clock
 │   │   ├── Navbar.tsx
@@ -193,7 +191,7 @@ Skanda Portfolio/
 │   │   ├── ProjectArtwork.tsx         # Monochrome blueprint SVG schematics
 │   │   ├── ProjectCard.tsx
 │   │   ├── ProjectDetails.tsx         # Quick View modal
-│   │   ├── Projects.tsx               # Filterable/searchable showcase + GitHub repos
+│   │   ├── Projects.tsx               # Filterable/searchable showcase + modals
 │   │   ├── Providers.tsx              # MotionConfig + SectionTransition
 │   │   ├── QuotesCarousel.tsx         # Auto-scrolling inspiring quotes
 │   │   ├── Resume.tsx
@@ -394,7 +392,7 @@ git push -u origin main
 | Studio portrait (`public/images/profile.jpg`) | Done |
 | Resume PDF (`public/Skanda_M_Rao_Resume.pdf`) | Done |
 | 5 Internships (with ABB logo & active indicator) | Done |
-| 11 Projects + 11 static `/projects/[slug]` case studies + live GitHub repos | Done |
+| 11 Projects + 11 static `/projects/[slug]` case studies | Done |
 | Leadership, 5 Achievements, 5 Certifications & 6 auto-scrolling quotes | Done |
 | Interactive 3D Business Card + QR + `/api/vcard` | Done |
 | Auto-scrolling Gallery (`public/gallery/`) + arrows + Lightbox | Ready (drop photos in) |
