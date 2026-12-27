@@ -14,8 +14,7 @@ const FILTER_CATEGORIES: { id: ProjectCategory; label: string }[] = [
   { id: "Artificial Intelligence", label: "AI" },
   { id: "Machine Learning", label: "ML" },
   { id: "Generative AI", label: "GenAI" },
-  { id: "Mobile Application Development", label: "Mobile" },
-  { id: "Web Development", label: "Web" },
+  { id: "Web Development", label: "Web & Full-Stack" },
   { id: "Conceptual Projects", label: "Conceptual" },
 ];
 

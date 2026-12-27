@@ -397,7 +397,9 @@ git push -u origin main
 | Interactive 3D Business Card + QR + `/api/vcard` | Done |
 | Auto-scrolling Gallery (`public/gallery/`) + arrows + Lightbox | Ready (drop photos in) |
 | Command Palette (`Ctrl+K`), IST Clock, OG Image, Sitemap & Print CSS | Done |
-| Individual project repo/demo URLs & screenshots | Optional |
+| Individual project repo/demo URLs & screenshots | Synced for 7 GitHub repos; add screenshots if desired |
+| **Pragna Vistara** — GitHub repo URL, live demo & README sync | **Pending (to be added later)** |
+| **Family Expense Agent** (`Improved_Family_Expense_Agent`) — README details (if public) | Optional |
 | Certificate PDFs/images under `public/certificates/` | Optional |
 | Instagram URL in `src/data/portfolio.ts` | Optional |
 | Resend API keys (`RESEND_API_KEY`, `CONTACT_TO_EMAIL`) | Optional (fallback active) |

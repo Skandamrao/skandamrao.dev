@@ -10,6 +10,11 @@ const labelMap: Record<ProjectVisualVariant, string> = {
   cart: "AGENTIC AI · ADK",
   nammy: "TOURISM · MULTILINGUAL",
   logic: "CODE → FLOWCHART",
+  traffic: "CV · GTSRB 97.1%",
+  expense: "AGENT · FINANCE",
+  sentiment: "NLP · BERT + TF-IDF",
+  wine: "ML · CLASSIFICATION",
+  fruit: "CNN · 100 CLASSES",
   gpt2: "NLP · GPT-2",
   diffusion: "DIFFUSION PIPELINE",
   gan: "IMAGE → IMAGE",
@@ -95,6 +100,81 @@ export function ProjectArtwork({ variant, className = "" }: ProjectArtworkProps)
             <path d="M128 110 H150 V139 H173" strokeOpacity="0.55" />
             <path d="M227 69 H258 V98 H284" stroke="#60A5FA" strokeOpacity="0.8" />
             <path d="M227 139 H258 V110 H284" strokeOpacity="0.55" />
+          </g>
+        )}
+
+        {variant === "traffic" && (
+          <g stroke="#E4E4E7" strokeWidth="1.25">
+            <polygon points="200,48 258,150 142,150" fill="#18181B" stroke="#60A5FA" strokeWidth="1.8" />
+            <line x1="200" y1="84" x2="200" y2="118" stroke="#E4E4E7" strokeWidth="2.4" strokeLinecap="round" />
+            <circle cx="200" cy="134" r="3" fill="#60A5FA" stroke="none" />
+            <rect x="82" y="72" width="38" height="38" rx="4" strokeOpacity="0.28" strokeDasharray="3 3" />
+            <rect x="280" y="102" width="42" height="42" rx="4" strokeOpacity="0.28" strokeDasharray="3 3" />
+          </g>
+        )}
+
+        {variant === "expense" && (
+          <g stroke="#E4E4E7" strokeWidth="1.2">
+            <rect x="82" y="56" width="236" height="98" rx="6" fill="#18181B" strokeOpacity="0.7" />
+            <line x1="102" y1="82" x2="178" y2="82" stroke="#60A5FA" strokeWidth="2" />
+            <rect x="102" y="114" width="22" height="22" rx="2" fill="#27272A" stroke="none" />
+            <rect x="136" y="102" width="22" height="34" rx="2" fill="#60A5FA" fillOpacity="0.85" stroke="none" />
+            <rect x="170" y="92" width="22" height="44" rx="2" fill="#E4E4E7" fillOpacity="0.45" stroke="none" />
+            <rect x="204" y="108" width="22" height="28" rx="2" fill="#60A5FA" fillOpacity="0.55" stroke="none" />
+            <rect x="238" y="86" width="22" height="50" rx="2" fill="#E4E4E7" fillOpacity="0.8" stroke="none" />
+            <rect x="272" y="98" width="22" height="38" rx="2" fill="#27272A" stroke="none" />
+          </g>
+        )}
+
+        {variant === "sentiment" && (
+          <g stroke="#E4E4E7" strokeWidth="1.2">
+            <rect x="78" y="54" width="126" height="66" rx="6" fill="#18181B" />
+            <line x1="94" y1="76" x2="180" y2="76" stroke="#60A5FA" strokeWidth="2" />
+            <line x1="94" y1="94" x2="162" y2="94" strokeOpacity="0.35" />
+            <path d="M126 120 L114 136 L142 120" fill="#18181B" stroke="#E4E4E7" />
+            <path d="M234 128 L258 96 L282 110 L316 68" stroke="#60A5FA" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+            <circle cx="316" cy="68" r="3.5" fill="#60A5FA" stroke="none" />
+            <line x1="230" y1="138" x2="322" y2="138" strokeOpacity="0.3" />
+          </g>
+        )}
+
+        {variant === "wine" && (
+          <g stroke="#E4E4E7" strokeWidth="1.2">
+            <line x1="76" y1="148" x2="324" y2="148" strokeOpacity="0.35" />
+            <line x1="76" y1="54" x2="76" y2="148" strokeOpacity="0.35" />
+            <line x1="92" y1="136" x2="310" y2="62" stroke="#60A5FA" strokeDasharray="4 4" strokeWidth="1.5" />
+            {[
+              [106, 128, false],
+              [132, 114, false],
+              [154, 134, false],
+              [184, 96, true],
+              [216, 108, false],
+              [238, 82, true],
+              [274, 72, true],
+              [296, 86, true],
+            ].map(([cx, cy, hi], i) => (
+              <circle
+                key={i}
+                cx={cx as number}
+                cy={cy as number}
+                r={hi ? 4.5 : 3.5}
+                fill={hi ? "#60A5FA" : "#E4E4E7"}
+                fillOpacity={hi ? 0.95 : 0.45}
+                stroke="none"
+              />
+            ))}
+          </g>
+        )}
+
+        {variant === "fruit" && (
+          <g stroke="#E4E4E7" strokeWidth="1.2">
+            <rect x="84" y="64" width="60" height="82" rx="6" fill="#18181B" strokeOpacity="0.6" />
+            <rect x="170" y="54" width="60" height="102" rx="6" fill="#18181B" stroke="#60A5FA" strokeWidth="1.5" />
+            <rect x="256" y="74" width="60" height="62" rx="6" fill="#18181B" strokeOpacity="0.6" />
+            <line x1="144" y1="105" x2="170" y2="105" stroke="#60A5FA" strokeDasharray="3 3" />
+            <line x1="230" y1="105" x2="256" y2="105" stroke="#60A5FA" strokeDasharray="3 3" />
+            <circle cx="200" cy="105" r="14" stroke="#60A5FA" strokeWidth="1.5" />
+            <circle cx="200" cy="105" r="4" fill="#60A5FA" stroke="none" />
           </g>
         )}
 
