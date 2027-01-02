@@ -129,7 +129,7 @@ These are the locked, authoritative color tokens defined in `src/app/globals.css
   - Large, high-contrast auto-scrolling horizontal gallery (`300px–440px` cards, `aspect-[16/10]`, full-color images).
   - Manual **← / → arrow controls** (both floating side buttons and header buttons), natural trackpad/touch swipe, hover pause, **Play / Pause** button, **Strip ↔ Grid** toggle (with real photos), and a crossfading full-screen **Lightbox** (`←`, `→`, `Esc`).
   - Automatically scans `public/gallery/` so you can drop photos in with zero code changes. Shows bespoke `FIG. 01–06` milestone archive prints until real photos are added.
-- **08 / Resume (`Resume.tsx`)**: Server-side auto-detection of `public/Skanda_M_Rao_Resume.pdf` via `src/lib/assets.ts` enabling **Download PDF**, **Open**, and inline **PDF Preview**.
+- **08 / Resume (`Resume.tsx`)**: Privacy-first **Available on request** panel with a pre-filled **Request via Gmail** button, default mail app fallback, and one-click email copy (no public PDF download exposed).
 - **Perspectives (`QuotesCarousel.tsx`)**: Auto-scrolling life-lessons quote band featuring 6 curated quotes (*Dr. A. P. J. Abdul Kalam*, *Swami Vivekananda*, *Nelson Mandela*, *Marie Curie*, *Albert Einstein*, *Confucius*) with pause-on-hover and manual navigation.
 - **Digital Business Card (`BusinessCard.tsx`)**:
   - Tactile 3D-flip matte-obsidian card (`1.62:1` ratio) with micro-dot texture, beveled inner letterpress frame, mouse-tilt sheen, `No. 001 / 2026` index, **ABB** mark, verified honor chips, and contact rails.
@@ -390,7 +390,7 @@ git push -u origin main
 | Personal details, email (`skandamrao2000@gmail.com`), phone & education (`2023–2027`) | Done |
 | GitHub (`github.com/Skandamrao`) & LinkedIn (`linkedin.com/in/skandamrao`) | Done |
 | Studio portrait (`public/images/profile.jpg`) | Done |
-| Resume PDF (`public/Skanda_M_Rao_Resume.pdf`) | Done |
+| Resume PDF (`public/Skanda_M_Rao_Resume.pdf`) | Intentionally removed for privacy (available on request via email) |
 | 5 Internships (with ABB logo & active indicator) | Done |
 | 11 Projects + 11 static `/projects/[slug]` case studies | Done |
 | Leadership, 5 Achievements, 5 Certifications & 6 auto-scrolling quotes | Done |

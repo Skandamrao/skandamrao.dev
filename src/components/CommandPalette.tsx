@@ -177,21 +177,24 @@ export function CommandPalette({ hasResume }: CommandPaletteProps) {
       },
     ];
 
-    if (hasResume) {
-      actions.push({
-        id: "act-resume",
-        label: "Download Resume PDF",
-        group: "Actions",
-        hint: "PDF",
-        icon: "download",
-        onSelect: closeAnd(() => {
-          const a = document.createElement("a");
-          a.href = portfolioConfig.resume.publicPath;
-          a.download = portfolioConfig.resume.fileName;
-          a.click();
-        }),
-      });
-    }
+    actions.push({
+      id: "act-resume",
+      label: hasResume ? "Request Resume via Email (Gmail)" : "Request Resume via Email (Gmail)",
+      group: "Actions",
+      hint: "Email",
+      icon: "arrow",
+      onSelect: closeAnd(() => {
+        window.open(
+          buildGmailComposeHref(portfolioConfig.socials.email, {
+            subject: "Resume Request — Skanda M Rao",
+            message:
+              "Hi Skanda,\n\nI came across your portfolio and would appreciate a copy of your latest resume.\n\nBest regards,",
+          }),
+          "_blank",
+          "noopener,noreferrer"
+        );
+      }),
+    });
 
     if (!isPlaceholderValue(portfolioConfig.socials.github)) {
       actions.push({

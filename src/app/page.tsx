@@ -18,12 +18,10 @@ import { Resume } from "@/components/Resume";
 import { ScrollProgress } from "@/components/ScrollProgress";
 import { Skills } from "@/components/Skills";
 import { portfolioConfig } from "@/data/portfolio";
-import { checkPublicFileExists } from "@/lib/assets";
 import { loadGalleryItems } from "@/lib/gallery";
 import { buildVCardString } from "@/lib/vcard";
 
 export default function HomePage() {
-  const hasResume = checkPublicFileExists(portfolioConfig.resume.publicPath);
   const vcardData = buildVCardString();
   const galleryItems = loadGalleryItems(portfolioConfig.gallery);
 
@@ -31,10 +29,10 @@ export default function HomePage() {
     <>
       <AmbientBackground />
       <ScrollProgress />
-      <Navbar hasResume={hasResume} />
-      <CommandPalette hasResume={hasResume} />
+      <Navbar />
+      <CommandPalette hasResume={false} />
       <main id="main-content" className="relative z-10">
-        <Hero hasResume={hasResume} />
+        <Hero />
         <div className="section-divider mx-auto max-w-6xl" aria-hidden="true" />
         <NowSection />
         <div className="section-divider mx-auto max-w-6xl" aria-hidden="true" />
@@ -52,7 +50,7 @@ export default function HomePage() {
         <div className="section-divider mx-auto max-w-6xl" aria-hidden="true" />
         <GallerySection items={galleryItems} />
         <div className="section-divider mx-auto max-w-6xl" aria-hidden="true" />
-        <Resume hasResume={hasResume} />
+        <Resume />
         <div className="section-divider mx-auto max-w-6xl" aria-hidden="true" />
         <QuotesCarousel />
         <div className="section-divider mx-auto max-w-6xl" aria-hidden="true" />

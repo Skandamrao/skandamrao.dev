@@ -1,7 +1,7 @@
 "use client";
 
 import { AnimatePresence, motion } from "framer-motion";
-import { Download, Menu, Search, X } from "lucide-react";
+import { Menu, Search, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import { portfolioConfig } from "@/data/portfolio";
 import { ThemeToggle } from "./ThemeToggle";
@@ -21,10 +21,10 @@ const MOBILE_EXTRA_ITEMS = [
 ] as const;
 
 interface NavbarProps {
-  hasResume: boolean;
+  hasResume?: boolean;
 }
 
-export function Navbar({ hasResume }: NavbarProps) {
+export function Navbar({ hasResume = false }: NavbarProps) {
   const [activeId, setActiveId] = useState<string>("home");
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -134,23 +134,13 @@ export function Navbar({ hasResume }: NavbarProps) {
             <kbd className="font-mono text-[10px]">⌘K</kbd>
           </button>
 
-          {hasResume ? (
-            <a
-              href={portfolioConfig.resume.publicPath}
-              download={portfolioConfig.resume.fileName}
-              className="hidden items-center gap-1.5 rounded-md bg-[var(--cta-bg)] px-3 py-1.5 text-xs font-medium text-[var(--cta-text)] transition-opacity hover:opacity-85 sm:inline-flex"
-            >
-              <Download className="h-3.5 w-3.5" aria-hidden="true" />
-              Resume
-            </a>
-          ) : (
-            <a
-              href="#resume"
-              className="hidden items-center rounded-md border border-[var(--border-strong)] px-3 py-1.5 text-xs font-medium text-[var(--text)] transition-colors hover:bg-[var(--surface-2)] sm:inline-flex"
-            >
-              Resume
-            </a>
-          )}
+          <a
+            href="#resume"
+            className="hidden items-center rounded-md border border-[var(--border-strong)] px-3 py-1.5 text-xs font-medium text-[var(--text)] transition-colors hover:bg-[var(--surface-2)] sm:inline-flex"
+            aria-label={hasResume ? "Resume" : "Request Resume"}
+          >
+            Resume
+          </a>
 
           <ThemeToggle />
 
@@ -208,12 +198,11 @@ export function Navbar({ hasResume }: NavbarProps) {
                 Quick Search
               </button>
               <a
-                href={hasResume ? portfolioConfig.resume.publicPath : "#resume"}
-                download={hasResume ? portfolioConfig.resume.fileName : undefined}
+                href="#resume"
                 onClick={() => setMobileOpen(false)}
                 className="mt-3 inline-flex w-full items-center justify-center gap-2 rounded-md bg-[var(--cta-bg)] px-4 py-2.5 text-sm font-medium text-[var(--cta-text)]"
               >
-                {hasResume ? "Download Resume" : "Resume"}
+                Request Resume
               </a>
             </div>
           </motion.div>

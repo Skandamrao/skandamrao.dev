@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowUpRight, CreditCard, Download, Mail } from "lucide-react";
+import { ArrowUpRight, CreditCard, Mail } from "lucide-react";
 import { portfolioConfig } from "@/data/portfolio";
 import { buildGmailComposeHref, isPlaceholderValue } from "@/lib/validation";
 import { AbbLogo } from "./AbbLogo";
@@ -9,11 +9,11 @@ import { LocalTime } from "./LocalTime";
 import { GitHubIcon, LinkedInIcon } from "./SocialIcons";
 
 interface HeroProps {
-  hasResume: boolean;
+  hasResume?: boolean;
 }
 
-export function Hero({ hasResume }: HeroProps) {
-  const { hero, socials, location, brand, resume } = portfolioConfig;
+export function Hero({ hasResume = false }: HeroProps) {
+  const { hero, socials, location, brand } = portfolioConfig;
 
   const emailPlaceholder = isPlaceholderValue(socials.email);
   const githubPlaceholder = isPlaceholderValue(socials.github);
@@ -89,16 +89,14 @@ export function Hero({ hasResume }: HeroProps) {
                 Digital Card
               </a>
 
-              {hasResume ? (
-                <a
-                  href={resume.publicPath}
-                  download={resume.fileName}
-                  className="inline-flex items-center gap-1.5 px-3 py-2.5 text-sm font-medium text-[var(--muted)] transition-colors hover:text-[var(--text)]"
-                >
-                  <Download className="h-4 w-4" aria-hidden="true" />
-                  Resume PDF
-                </a>
-              ) : null}
+              <a
+                href="#resume"
+                aria-label={hasResume ? "Resume" : "Request Resume"}
+                className="inline-flex items-center gap-1.5 px-3 py-2.5 text-sm font-medium text-[var(--muted)] transition-colors hover:text-[var(--text)]"
+              >
+                <Mail className="h-4 w-4" aria-hidden="true" />
+                Request Resume
+              </a>
             </motion.div>
 
             {/* Inline social links */}
