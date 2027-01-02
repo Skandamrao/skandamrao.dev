@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     template: "%s | Skanda M Rao",
   },
   description:
-    "Personal portfolio of Skanda M Rao — B.E. CSE (AI & ML) undergraduate at MIT Mysore ('27) and Business Intelligence & Data Analytics Intern at ABB building practical AI systems, software, and interfaces.",
+    "Personal portfolio of Skanda M Rao — B.E. CSE (AI & ML) undergraduate at Maharaja Institute of Technology Mysore ('27) and Business Intelligence & Data Analytics Intern at ABB building practical AI systems, software, and interfaces.",
   keywords: [
     "Skanda M Rao",
     "Portfolio",
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     "ABB",
     "FastAPI",
     "Next.js",
-    "MIT Mysore",
+    "Maharaja Institute of Technology Mysore",
     "Mysuru",
   ],
   authors: [{ name: "Skanda M Rao" }],

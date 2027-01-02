@@ -13,7 +13,11 @@ import {
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { portfolioConfig } from "@/data/portfolio";
-import { buildGmailComposeHref, isPlaceholderValue } from "@/lib/validation";
+import {
+  buildGmailComposeHref,
+  isPlaceholderValue,
+  RESUME_REQUEST_EMAIL,
+} from "@/lib/validation";
 import { GitHubIcon, LinkedInIcon } from "./SocialIcons";
 
 interface CommandPaletteProps {
@@ -185,11 +189,7 @@ export function CommandPalette({ hasResume }: CommandPaletteProps) {
       icon: "arrow",
       onSelect: closeAnd(() => {
         window.open(
-          buildGmailComposeHref(portfolioConfig.socials.email, {
-            subject: "Resume Request — Skanda M Rao",
-            message:
-              "Hi Skanda,\n\nI came across your portfolio and would appreciate a copy of your latest resume.\n\nBest regards,",
-          }),
+          buildGmailComposeHref(portfolioConfig.socials.email, RESUME_REQUEST_EMAIL),
           "_blank",
           "noopener,noreferrer"
         );

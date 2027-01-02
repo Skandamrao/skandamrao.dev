@@ -115,7 +115,7 @@ These are the locked, authoritative color tokens defined in `src/app/globals.css
 - **Command Palette (`CommandPalette.tsx`)**: Trigger with `Ctrl+K` / `⌘K` (or navbar button) to jump to sections, open any of the 11 project case studies, toggle dark/light mode, copy email, download resume, or open GitHub/LinkedIn.
 - **Hero (`Hero.tsx`)**: Editorial introduction, **live Mysuru local time (IST)** (`LocalTime.tsx`), action CTAs, social links, studio portrait (`public/images/profile.jpg`), and structured metadata ledger featuring the **ABB** wordmark logo (`AbbLogo.tsx`).
 - **Now Strip (`NowSection.tsx`)**: Compact 3-column status block (*Working*, *Building*, *Exploring*).
-- **01 / About (`About.tsx`)**: Background summary, core focus areas, education (**B.E. CSE – AI & ML, MIT Mysore, 2023–2027**), and perspective.
+- **01 / About (`About.tsx`)**: Background summary, core focus areas, education (**B.E. CSE – AI & ML, Maharaja Institute of Technology Mysore, 2023–2027**), and perspective.
 - **02 / Capabilities (`Skills.tsx`)**: Hairline-divided `01–04` skills matrix covering *Programming, Web & Backend*, *AI, ML & Agentic Systems*, *BI, Data Analytics & Cloud Tools*, and *Design & Leadership Skills* (no fabricated percentage bars).
 - **03 / Selected Work (`Projects.tsx`, `ProjectCard.tsx`, `ProjectDetails.tsx`, `/projects/[slug]`)**:
   - 11 projects led by 4 flagship 2026 builds (**Pragna Vistara**, **Cart Engine AI**, **Vibe-to-Code Logic Visualizer**, **NammaMysuru.ai**), plus earlier AI/ML, Flutter, and conceptual entries.
@@ -280,7 +280,7 @@ Replace `public/Skanda_M_Rao_Resume.pdf` and rebuild (`npm run build`). Download
      {
        src: "/gallery/innovotsava-2026.jpg",
        title: "Innovotsava 2026",
-       caption: "1st Prize for Pragna Vistara — MIT Mysore",
+       caption: "1st Prize for Pragna Vistara — Maharaja Institute of Technology Mysore",
        tag: "Award",
        date: "2026",
      },
@@ -351,7 +351,7 @@ cp .env.example .env.local
 ## SEO, Metadata & Print Mode
 
 - **Open Graph Preview**: Auto-generated `1200×630` card served at `/opengraph-image`.
-- **Structured Data**: Person JSON-LD schema inside `src/app/layout.tsx` referencing verified GitHub & LinkedIn URLs and MIT Mysore affiliation.
+- **Structured Data**: Person JSON-LD schema inside `src/app/layout.tsx` referencing verified GitHub & LinkedIn URLs and Maharaja Institute of Technology Mysore affiliation.
 - **Sitemap & Robots**: `/sitemap.xml` includes `/` plus all 11 `/projects/[slug]` routes; `/robots.txt` disallows `/api/`.
 - **Print Mode**: Pressing `Ctrl+P` / `Cmd+P` hides the navbar, animated canvas, interactive buttons, and forms, outputting a clean single-color summary sheet.
 

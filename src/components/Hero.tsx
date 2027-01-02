@@ -172,11 +172,14 @@ export function Hero({ hasResume = false }: HeroProps) {
                   </dd>
                 </div>
                 <div className="flex items-start justify-between gap-4 px-5 py-3.5">
-                  <dt className="font-mono text-[11px] text-[var(--muted)] uppercase">
+                  <dt className="shrink-0 font-mono text-[11px] text-[var(--muted)] uppercase">
                     Education
                   </dt>
-                  <dd className="text-right text-[var(--text)]">
-                    MIT Mysore · 2023–2027
+                  <dd className="text-right leading-snug text-[var(--text)]">
+                    Maharaja Institute of Technology Mysore
+                    <span className="mt-0.5 block font-mono text-xs text-[var(--muted)]">
+                      2023–2027
+                    </span>
                   </dd>
                 </div>
                 <div className="flex items-start justify-between gap-4 px-5 py-3.5">

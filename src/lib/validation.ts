@@ -81,6 +81,27 @@ export function buildGmailComposeHref(
   return `https://mail.google.com/mail/?${params.toString()}`;
 }
 
+export const RESUME_REQUEST_EMAIL = {
+  subject: "Resume Request — Skanda M Rao",
+  message: [
+    "Hi Skanda,",
+    "",
+    "Hope you're doing well!",
+    "",
+    "I came across your portfolio and enjoyed exploring your projects and work in AI/ML, data analytics, and software development. Could you please share a copy of your latest resume when you get a moment?",
+    "",
+    "A quick note about why I'm reaching out:",
+    "- Name: ",
+    "- Organization / Team: ",
+    "- Purpose (Internship / Full-time role / Collaboration / Speaking): ",
+    "",
+    "Looking forward to hearing from you and connecting!",
+    "",
+    "Warm regards,",
+    "[Your Name]",
+  ].join("\n"),
+};
+
 export function isPlaceholderValue(value: string): boolean {
   const v = value.trim();
   return (

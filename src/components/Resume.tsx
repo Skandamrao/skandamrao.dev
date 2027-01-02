@@ -3,21 +3,19 @@
 import { Check, Copy, Lock, Mail } from "lucide-react";
 import { useState } from "react";
 import { portfolioConfig } from "@/data/portfolio";
-import { buildGmailComposeHref, buildMailtoHref } from "@/lib/validation";
+import {
+  buildGmailComposeHref,
+  buildMailtoHref,
+  RESUME_REQUEST_EMAIL,
+} from "@/lib/validation";
 import { SectionHeading } from "./SectionHeading";
-
-const RESUME_REQUEST_VALUES = {
-  subject: "Resume Request — Skanda M Rao",
-  message:
-    "Hi Skanda,\n\nI came across your portfolio and would appreciate a copy of your latest resume.\n\nBest regards,",
-};
 
 export function Resume() {
   const { socials } = portfolioConfig;
   const [copied, setCopied] = useState(false);
 
-  const gmailHref = buildGmailComposeHref(socials.email, RESUME_REQUEST_VALUES);
-  const mailtoHref = buildMailtoHref(socials.email, RESUME_REQUEST_VALUES);
+  const gmailHref = buildGmailComposeHref(socials.email, RESUME_REQUEST_EMAIL);
+  const mailtoHref = buildMailtoHref(socials.email, RESUME_REQUEST_EMAIL);
 
   const handleCopy = async () => {
     try {

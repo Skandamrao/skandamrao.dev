@@ -92,7 +92,7 @@ export async function GET() {
         {
           id: "education",
           header: "Education",
-          body: "B.E. CSE (AI & ML), MIT Mysore (2023–2027)",
+          body: "B.E. CSE (AI & ML), Maharaja Institute of Technology Mysore (2023–2027)",
         },
         {
           id: "focus",

@@ -23,7 +23,7 @@ export const portfolioConfig: PortfolioConfig = {
       "Technical Speaker & Student Leader",
     ],
     description:
-      "Computer Science undergraduate (AI & ML) at MIT Mysore and BI Intern at ABB. I build applied GenAI tools, multi-agent backends, dashboards, and clean web interfaces.",
+      "Computer Science undergraduate (AI & ML) at Maharaja Institute of Technology Mysore and BI Intern at ABB. I build applied GenAI tools, multi-agent backends, dashboards, and clean web interfaces.",
     currentFocus: "BI & Data Analytics Intern at ABB · Building AI Systems",
     showAvailabilityBadge: true,
     // Add your photo at public/images/profile.jpg and set "/images/profile.jpg" below.
@@ -32,7 +32,7 @@ export const portfolioConfig: PortfolioConfig = {
 
   about: {
     whoIAm:
-      "Final-year-track Computer Science student in AI & ML at Maharaja Institute of Technology, Mysore (2023–2027), currently interning in Business Intelligence & Data Analytics at ABB. Across five internships, hackathons, and university workshops, I've focused on building LLM apps, agentic backends, dashboards, and interfaces that hold up under real use.",
+      "Final-year-track Computer Science student in AI & ML at Maharaja Institute of Technology Mysore (2023–2027), currently interning in Business Intelligence & Data Analytics at ABB. Across five internships, hackathons, and university workshops, I've focused on building LLM apps, agentic backends, dashboards, and interfaces that hold up under real use.",
     whatIDo: [
       "Build Generative AI, Agentic AI, RAG, and LLM-powered applications.",
       "Develop full-stack web apps using React, Next.js, TypeScript, and FastAPI.",
@@ -46,7 +46,7 @@ export const portfolioConfig: PortfolioConfig = {
       degree: "B.E. – Computer Science and Engineering",
       specialization: "Artificial Intelligence and Machine Learning",
       department: "Department of CSE–AI&ML",
-      institution: "Maharaja Institute of Technology, Mysore",
+      institution: "Maharaja Institute of Technology Mysore",
       location: "Mysuru, Karnataka, India",
       expectedGraduation: "2023 – 2027 (Expected Graduation: 2027)",
       academicDetails:
@@ -172,7 +172,7 @@ export const portfolioConfig: PortfolioConfig = {
     {
       id: "pragna-vistara",
       title: "Pragna Vistara",
-      subtitle: "1st Prize — Innovotsava 2026, MIT Mysore · 2026",
+      subtitle: "1st Prize — Innovotsava 2026, Maharaja Institute of Technology Mysore · 2026",
       categoryLabel: "Generative AI / EdTech Platform",
       filterCategories: ["Artificial Intelligence", "Generative AI", "Web Development"],
       status: "Completed",
@@ -180,7 +180,7 @@ export const portfolioConfig: PortfolioConfig = {
       shortDescription:
         "AI-powered learning platform for Classes 9–12 with conceptual answer evaluation, misconception detection, and offline-first support.",
       fullDescription:
-        "Built an AI-powered learning platform for Classes 9–12 featuring conceptual answer evaluation, misconception detection, and personalized learning support. Implemented with React, FastAPI, IndexedDB, and Gemini AI with offline-first learning capabilities. Awarded 1st Prize at Innovotsava 2026 – Discovery Day, MIT Mysore.",
+        "Built an AI-powered learning platform for Classes 9–12 featuring conceptual answer evaluation, misconception detection, and personalized learning support. Implemented with React, FastAPI, IndexedDB, and Gemini AI with offline-first learning capabilities. Awarded 1st Prize at Innovotsava 2026 – Discovery Day, Maharaja Institute of Technology Mysore.",
       problemOrPurpose:
         "Supports school students with deeper conceptual feedback and accessible learning tools that work reliably even with limited connectivity.",
       tags: ["React", "FastAPI", "Gemini AI", "IndexedDB", "Offline-First"],
@@ -461,7 +461,7 @@ export const portfolioConfig: PortfolioConfig = {
       id: "innovatex-cosmic",
       organization: "InnovateX & COSMIC Magazine",
       role: "Head, Event Coordinator & Editorial Board",
-      affiliation: "Department of CSE–AI&ML, MIT Mysore",
+      affiliation: "Department of CSE–AI&ML, Maharaja Institute of Technology Mysore",
       description:
         "Led a one-year tenure planning and coordinating technical events, workshops, and student initiatives—while heading the editorial teams for COSMIC 1.0 & 4.0 departmental magazines covering AI/ML research and student innovation.",
       accent: "primary",
@@ -476,13 +476,13 @@ export const portfolioConfig: PortfolioConfig = {
       id: "technical-speaking",
       organization: "Technical Speaking & Community",
       role: "Speaker & Open Source Contributor",
-      affiliation: "MIT Mysore · Mandya University · Open Source Connect India",
+      affiliation: "Maharaja Institute of Technology Mysore · Mandya University · Open Source Connect India",
       description:
         "Delivered practical hands-on workshops and live demos on Generative AI, prompt engineering, Git/GitHub, and Vercel deployment—reaching 750+ BCA/B.Sc. and 1,500+ engineering students alongside open-source contributions.",
       accent: "secondary",
       initiatives: [
         "Speaker — AI Tools Workshop, Mandya University",
-        "Technical Speaker — ARGHYA 1.0 & 2.0, MIT Mysore",
+        "Technical Speaker — ARGHYA 1.0 & 2.0, Maharaja Institute of Technology Mysore",
         "Conducted Git, GitHub & Vercel hands-on workshops",
         "Open Source Contributor — Open Source Connect India 2025",
       ],
@@ -531,7 +531,7 @@ export const portfolioConfig: PortfolioConfig = {
     {
       id: "innovotsava-2026",
       title: "1st Prize — Innovotsava 2026",
-      event: "Discovery Day · MIT Mysore",
+      event: "Discovery Day · Maharaja Institute of Technology Mysore",
       description:
         "Awarded 1st Prize for Pragna Vistara, an AI-powered educational platform recognized for innovation and practical impact.",
       highlight: "Winner",
@@ -547,7 +547,7 @@ export const portfolioConfig: PortfolioConfig = {
     {
       id: "sparkverse-2026",
       title: "Runner-Up — SPARKVERSE+ 2026",
-      event: "Healthcare Domain · MIT Mysore",
+      event: "Healthcare Domain · Maharaja Institute of Technology Mysore",
       description:
         "Developed a technology-driven solution addressing a real-world healthcare challenge.",
       highlight: "Runner-Up",
@@ -555,7 +555,7 @@ export const portfolioConfig: PortfolioConfig = {
     {
       id: "letter-of-appreciation",
       title: "Letter of Appreciation",
-      event: "Dept. of CSE–AI&ML · MIT Mysore (2024–2025)",
+      event: "Dept. of CSE–AI&ML · Maharaja Institute of Technology Mysore (2024–2025)",
       description:
         "Recognized for creative contributions to departmental event branding and poster design.",
     },
@@ -578,7 +578,7 @@ export const portfolioConfig: PortfolioConfig = {
   gallery: [
     {
       src: "/gallery/set1-01-letter-of-appreciation.jpg",
-      title: "Letter of Appreciation — MIT Mysore",
+      title: "Letter of Appreciation — Maharaja Institute of Technology Mysore",
       caption: "Recognized by Dept. of CSE–AI&ML for event branding & poster design.",
       tag: "Recognition",
       date: "2024–25",
@@ -586,9 +586,9 @@ export const portfolioConfig: PortfolioConfig = {
     {
       src: "/gallery/set1-02-git-github-workshop.jpg",
       title: "Open Source Workshop — Git & GitHub",
-      caption: "Conducting a hands-on version control session with the InnovateX team & faculty.",
+      caption: "Hands-on version control session with the InnovateX team & faculty at Maharaja Institute of Technology Mysore.",
       tag: "Workshop",
-      date: "MIT Mysore",
+      date: "Mysuru",
     },
     {
       src: "/gallery/set1-03-iisc-open-day-2025.jpg",
@@ -607,7 +607,7 @@ export const portfolioConfig: PortfolioConfig = {
     {
       src: "/gallery/set1-05-arivu-youth-programme.jpg",
       title: "ARIVU — Youth Programme",
-      caption: "CSE–AI&ML student outreach team representing MIT Mysore.",
+      caption: "CSE–AI&ML student outreach team representing Maharaja Institute of Technology Mysore.",
       tag: "Community",
       date: "ARIVU",
     },
@@ -621,7 +621,7 @@ export const portfolioConfig: PortfolioConfig = {
     {
       src: "/gallery/set1-07-cosmic-principal-launch.jpg",
       title: "COSMIC Magazine — Principal Review",
-      caption: "Presenting the departmental magazine to MIT Mysore Principal.",
+      caption: "Presenting the departmental magazine to Maharaja Institute of Technology Mysore Principal.",
       tag: "Editorial",
       date: "COSMIC",
     },
@@ -670,16 +670,16 @@ export const portfolioConfig: PortfolioConfig = {
     {
       src: "/gallery/set2-04-stage-plaque.jpg",
       title: "Appreciation Plaque Presentation",
-      caption: "Receiving a framed token of appreciation on stage with faculty.",
+      caption: "Receiving a framed token of appreciation on stage at Maharaja Institute of Technology Mysore.",
       tag: "Recognition",
-      date: "MIT Mysore",
+      date: "Mysuru",
     },
     {
       src: "/gallery/set2-05-department-letter.jpg",
       title: "Department Appreciation Letter",
-      caption: "Honored by Dept. of CSE–AI&ML leadership at MIT Mysore.",
+      caption: "Honored by Dept. of CSE–AI&ML leadership at Maharaja Institute of Technology Mysore.",
       tag: "Recognition",
-      date: "MIT Mysore",
+      date: "Mysuru",
     },
     {
       src: "/gallery/set2-06-sap-inside-track-blr.jpg",
@@ -712,7 +712,7 @@ export const portfolioConfig: PortfolioConfig = {
     {
       src: "/gallery/set3-04-hack4hire-2026.jpg",
       title: "HACK 4 HIRE 2026",
-      caption: "Receiving the trophy on stage at MIT Mysore.",
+      caption: "Receiving the trophy on stage at Maharaja Institute of Technology Mysore.",
       tag: "Award",
       date: "2026",
     },
@@ -726,14 +726,14 @@ export const portfolioConfig: PortfolioConfig = {
     {
       src: "/gallery/set3-06-induction-hall.jpg",
       title: "Induction Program 2026 — Session",
-      caption: "Addressing the full student hall at MIT Mysore.",
+      caption: "Addressing the full student hall at Maharaja Institute of Technology Mysore.",
       tag: "Speaker",
       date: "2026",
     },
     {
       src: "/gallery/set3-07-arghya-2-collage.jpg",
       title: "ARGHYA 2.0 — Hack to Vibe",
-      caption: "Event highlights from MIT Mysore CSE–AI&ML × InnovateX.",
+      caption: "Event highlights from Maharaja Institute of Technology Mysore CSE–AI&ML × InnovateX.",
       tag: "Event",
       date: "ARGHYA",
     },
@@ -796,7 +796,7 @@ export const portfolioConfig: PortfolioConfig = {
     {
       src: "/gallery/set4-02-autown25-winners.jpg",
       title: "3rd Place — AUTOWN'25 AACE",
-      caption: "Team MIT Mysore holding trophy & certificates for Cart Engine AI.",
+      caption: "Team Maharaja Institute of Technology Mysore holding trophy & certificates for Cart Engine AI.",
       tag: "BITS Pilani",
       date: "Feb 2026",
     },
