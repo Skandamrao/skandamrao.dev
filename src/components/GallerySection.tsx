@@ -439,7 +439,7 @@ export function GallerySection({ items }: GallerySectionProps) {
                           src={item.src}
                           alt={item.caption || item.title}
                           loading="lazy"
-                          className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                          className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
                         />
                         <span className="absolute top-2.5 left-2.5 rounded bg-black/70 px-2 py-0.5 font-mono text-[10px] font-medium tracking-wider text-white backdrop-blur-xs">
                           FIG. {String(realIndex + 1).padStart(2, "0")}
@@ -524,7 +524,7 @@ export function GallerySection({ items }: GallerySectionProps) {
                     src={item.src}
                     alt={item.caption || item.title}
                     loading="lazy"
-                    className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                    className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
                   />
                   <span className="absolute top-2.5 left-2.5 rounded bg-black/70 px-2 py-0.5 font-mono text-[10px] text-white backdrop-blur-xs">
                     FIG. {String(idx + 1).padStart(2, "0")}
