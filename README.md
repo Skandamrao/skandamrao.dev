@@ -106,12 +106,12 @@ These are the locked, authoritative color tokens defined in `src/app/globals.css
 - **Monochrome + Cobalt Theme**: Obsidian dark mode (`#0A0A0C`) and gallery-paper light mode (`#FAFAFA`) with a restrained cobalt accent (`#60A5FA` / `#2563EB`), persisted in `localStorage` (`smr-theme`) with an inline anti-FOUC initialization script.
 - **Interactive Animated Background** (`AmbientBackground.tsx`): Full-viewport `<canvas>` vector-node constellation with smooth trigonometric drift, proximity hairlines, pointer-reactive cobalt illumination, masked `64px` architectural grid, and a slow horizon light sweep. Adapts automatically to dark/light themes, pauses when the tab is hidden, hides on print, and respects `prefers-reduced-motion`.
 - **Route & Section Transitions**:
-  - `src/app/template.tsx`: Architectural curtain wipe with `SMR` monogram, leading cobalt accent line, and upward content lift on every page navigation (e.g. `/` ↔ `/projects/[slug]`).
+  - `src/app/template.tsx`: Architectural curtain wipe with the `SKMR` wordmark, leading cobalt accent line, and upward content lift on every page navigation (e.g. `/` ↔ `/projects/[slug]`).
   - `SectionTransition.tsx`: Crisp translucent horizontal sweep veil with section index callout (e.g. `03 / Selected Work`, `07 / Gallery`) whenever jumping to a section via Navbar, Hero, Footer, or `Ctrl+K`.
 - **Accessibility & Performance**: Semantic HTML, skip-to-content link, visible focus rings, keyboard navigation (`Escape`, `←/→`, `Ctrl+K`), `MotionConfig reducedMotion="user"`, dynamic copyright year (`useSyncExternalStore`), and print-friendly `@media print` styling.
 
 ### Sections & Interactive Modules
-- **Navbar (`Navbar.tsx`)**: Sticky minimalist header with `SMR` mark, hairline underline active-section tracker (`IntersectionObserver`), `⌘K` Command Palette trigger, Resume download CTA, Theme toggle, and responsive mobile drawer.
+- **Navbar (`Navbar.tsx`)**: Sticky minimalist header with the theme-adaptive `SKMR` logo mark (`BrandLogo.tsx`), hairline underline active-section tracker (`IntersectionObserver`), `⌘K` Command Palette trigger, Resume request CTA, Theme toggle, and responsive mobile drawer.
 - **Command Palette (`CommandPalette.tsx`)**: Trigger with `Ctrl+K` / `⌘K` (or navbar button) to jump to sections, open any of the 11 project case studies, toggle dark/light mode, copy email, download resume, or open GitHub/LinkedIn.
 - **Hero (`Hero.tsx`)**: Editorial introduction, **live Mysuru local time (IST)** (`LocalTime.tsx`), action CTAs, social links, studio portrait (`public/images/profile.jpg`), and structured metadata ledger featuring the **ABB** wordmark logo (`AbbLogo.tsx`).
 - **Now Strip (`NowSection.tsx`)**: Compact 3-column status block (*Working*, *Building*, *Exploring*).
@@ -123,9 +123,9 @@ These are the locked, authoritative color tokens defined in `src/app/globals.css
   - Bespoke monochrome blueprint SVG artwork (`ProjectArtwork.tsx`).
   - Dual exploration: **Quick View** modal *and* **11 statically generated case-study pages** (`/projects/[slug]`) with prev/next navigation and shareable SEO metadata.
 - **04 / Experience (`Experience.tsx`)**: Tabular hairline-separated ledger covering all 5 internships (*ABB*, *Skillbit Technologies*, *Snestron Systems Pvt. Ltd.*, *Prodigy InfoTech*, *RunShaw Technologies Pvt. Ltd.*) with a live green indicator and **ABB** wordmark on the current role (`Nov 2026 – Present`).
-- **05 / Leadership & Speaking (`Activities.tsx`)**: Highlights **InnovateX**, **COSMIC 1.0 & 4.0**, **Mandya University AI Tools Workshop (750+ BCA/B.Sc. & 1,500+ engineering students)**, **ARGHYA 1.0 & 2.0**, **Git/GitHub & Vercel workshops**, and **Open Source Connect India 2025**.
-- **06 / Recognition & Credentials (`Certifications.tsx`)**: Achievements ledger (*1st Prize Innovotsava 2026*, *3rd Place AUTOWN'25 BITS Pilani Hyderabad*, *Runner-Up SPARKVERSE+ 2026*, *Letter of Appreciation*, *7th Place ML Quiz*) + 5 certifications (*3 Anthropic*, *Deloitte Forage*, *AI for Techies*).
-- **07 / Moments & Archive (`GallerySection.tsx`)**:
+- **05 / Leadership & Speaking (`Activities.tsx`, `EditorialShowcase.tsx`)**: Highlights **InnovateX**, **COSMIC Vol. 1 (Jan 2025) & COSMIC 4.0 (Jun 2026)** (*Editorial Board Member*, with original unmodified magazine covers + interactive evidence modal showcasing Editorial Board pages, poem, essays, photography & CARTENGINE feature), **Mandya University AI Tools Workshop**, **ARGHYA 1.0 & 2.0**, **Git/GitHub & Vercel workshops**, and **Open Source Connect India 2025**.
+- **06 / Recognition & Credentials (`Certifications.tsx`)**: Achievements ledger (*1st Prize Innovotsava 2026* → linked to `/projects/pragna-vistara`, *3rd Place AUTOWN'25 BITS Pilani Hyderabad* → linked to `/projects/cart-engine-ai`, *Runner-Up SPARKVERSE+ 2026*, *Letter of Appreciation*, *7th Place ML Quiz*) + 5 certifications (*3 Anthropic*, *Deloitte Forage*, *AI for Techies*).
+- **07 / Moments & Archive (`GallerySection.tsx`)**: 35 curated, WebP-optimized photos (`public/gallery/*.webp`, ~3.58 MB total, down from 7.47 MB JPEG).
   - Large, high-contrast auto-scrolling horizontal gallery (`300px–440px` cards, `aspect-[16/10]`, full-color images).
   - Manual **← / → arrow controls** (both floating side buttons and header buttons), natural trackpad/touch swipe, hover pause, **Play / Pause** button, **Strip ↔ Grid** toggle (with real photos), and a crossfading full-screen **Lightbox** (`←`, `→`, `Esc`).
   - Automatically scans `public/gallery/` so you can drop photos in with zero code changes. Shows bespoke `FIG. 01–06` milestone archive prints until real photos are added.
@@ -162,7 +162,7 @@ Skanda Portfolio/
 │   │   ├── projects/
 │   │   │   └── [slug]/page.tsx        # 11 static case-study pages
 │   │   ├── globals.css                # Theme tokens, grid/gallery/print styles
-│   │   ├── icon.svg                   # Custom SMR monogram favicon
+│   │   ├── icon.svg                   # Custom SKMR mark favicon
 │   │   ├── layout.tsx                 # Metadata, JSON-LD, anti-FOUC script, Analytics
 │   │   ├── not-found.tsx              # Custom 404 page
 │   │   ├── opengraph-image.tsx        # Auto-generated 1200×630 social preview card
@@ -175,6 +175,8 @@ Skanda Portfolio/
 │   │   ├── AbbLogo.tsx                # Geometric ABB wordmark SVG
 │   │   ├── About.tsx
 │   │   ├── Activities.tsx
+│   │   ├── BrandLogo.tsx              # Theme-adaptive SKMR mark & wordmark
+│   │   ├── EditorialShowcase.tsx      # COSMIC Vol. 1 & 4.0 covers + evidence modal
 │   │   ├── AmbientBackground.tsx      # Interactive canvas constellation + grid sweep
 │   │   ├── BackToTop.tsx
 │   │   ├── BusinessCard.tsx           # 3D flip card + QR + vCard + Google Wallet

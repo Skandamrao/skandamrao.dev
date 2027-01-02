@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import { usePathname } from "next/navigation";
 import type { ReactNode } from "react";
+import { BrandLogo } from "@/components/BrandLogo";
 
 /**
  * Noticeable, Swiss-editorial route transition mounted on every Next.js navigation.
@@ -24,14 +25,13 @@ export default function Template({ children }: { children: ReactNode }) {
         style={{ transformOrigin: "top center" }}
         className="pointer-events-none fixed inset-0 z-[70] flex items-center justify-center border-b border-[var(--accent-2)]/50 bg-[var(--bg)]"
       >
-        <motion.span
-          initial={{ opacity: 0.9, y: 0 }}
+        <motion.div
+          initial={{ opacity: 0.95, y: 0 }}
           animate={{ opacity: 0, y: -18 }}
-          transition={{ duration: 0.3, ease: "easeOut" }}
-          className="font-mono text-xs font-semibold tracking-[0.28em] text-[var(--text)] uppercase"
+          transition={{ duration: 0.34, ease: "easeOut" }}
         >
-          SMR
-        </motion.span>
+          <BrandLogo variant="wordmark" className="h-12 w-auto" />
+        </motion.div>
       </motion.div>
 
       {/* Leading cobalt accent hairline following the curtain edge */}

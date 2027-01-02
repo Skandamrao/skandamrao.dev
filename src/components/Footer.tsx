@@ -3,6 +3,7 @@
 import { useSyncExternalStore } from "react";
 import { portfolioConfig } from "@/data/portfolio";
 import { buildGmailComposeHref, isPlaceholderValue } from "@/lib/validation";
+import { BrandLogo } from "./BrandLogo";
 import { LocalTime } from "./LocalTime";
 
 const emptySubscribe = () => () => {};
@@ -19,10 +20,10 @@ export function Footer() {
     <footer className="border-t border-[var(--border)] py-10">
       <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-6 px-4 sm:flex-row sm:items-center sm:px-6 lg:px-8">
         <div>
-          <p className="text-sm font-semibold text-[var(--text)]">
-            {brand.fullName}
-          </p>
-          <p className="mt-0.5 text-xs text-[var(--muted)]">
+          <a href="#home" aria-label={brand.fullName} className="inline-block transition-opacity hover:opacity-85">
+            <BrandLogo variant="wordmark" className="h-9 w-auto" />
+          </a>
+          <p className="mt-2 text-xs text-[var(--muted)]">
             {brand.footerTagline}
           </p>
         </div>

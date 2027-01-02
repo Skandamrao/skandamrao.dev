@@ -13,6 +13,7 @@ import QRCode from "qrcode";
 import { useEffect, useState, type PointerEvent } from "react";
 import { portfolioConfig } from "@/data/portfolio";
 import { AbbLogo } from "./AbbLogo";
+import { BrandLogo } from "./BrandLogo";
 import { SectionHeading } from "./SectionHeading";
 
 interface BusinessCardProps {
@@ -200,7 +201,7 @@ export function BusinessCard({ vcardData }: BusinessCardProps) {
               </div>
               <div>
                 <dt className="uppercase">Pass ID</dt>
-                <dd className="mt-0.5 text-[var(--text)]">SMR-2026</dd>
+                <dd className="mt-0.5 text-[var(--text)]">SKMR-2026</dd>
               </div>
             </dl>
 
@@ -277,8 +278,8 @@ export function BusinessCard({ vcardData }: BusinessCardProps) {
                     {/* Top Rail */}
                     <div className="relative flex items-center justify-between gap-4 px-1">
                       <div className="flex items-center gap-2.5">
-                        <span className="inline-flex h-8 w-8 items-center justify-center rounded-md border border-white/20 bg-white/[0.04] font-mono text-[10px] font-bold tracking-wider text-white">
-                          {brand.monogram}
+                        <span className="inline-flex h-9 w-9 items-center justify-center rounded-md border border-white/15 bg-white/[0.03] p-1.5">
+                          <BrandLogo variant="mark" forceDark className="h-full w-auto" />
                         </span>
                         <div className="hidden font-mono text-[9px] leading-tight tracking-[0.16em] text-[#71717a] uppercase sm:block">
                           <p>Digital Card</p>
@@ -304,7 +305,7 @@ export function BusinessCard({ vcardData }: BusinessCardProps) {
                         Business Intelligence &amp; Data Analytics Intern
                       </p>
                       <p className="mt-0.5 text-[11px] text-[#a1a1aa]">
-                        B.E. CSE (AI &amp; ML) · Maharaja Institute of Technology, Mysore (&apos;27)
+                        B.E. CSE (AI &amp; ML) · Maharaja Institute of Technology Mysore (&apos;27)
                       </p>
 
                       {/* Verified micro highlights */}

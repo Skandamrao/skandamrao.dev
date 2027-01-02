@@ -40,3 +40,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# standalone research dossiers & raw extracted print assets (web WebPs live in public/images/editorial/)
+/editorial-portfolio/

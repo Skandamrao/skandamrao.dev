@@ -1,13 +1,12 @@
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
+import { BrandLogo } from "@/components/BrandLogo";
 
 export default function NotFound() {
   return (
     <main className="flex min-h-screen flex-col items-center justify-center bg-[var(--bg)] px-6 text-center text-[var(--text)]">
-      <div className="mb-6 inline-flex h-14 w-14 items-center justify-center rounded-2xl border border-[var(--border-strong)] bg-[var(--surface)] font-mono text-sm font-bold">
-        <span className="bg-gradient-to-br from-[var(--accent)] to-[var(--accent-2)] bg-clip-text text-transparent">
-          SMR
-        </span>
+      <div className="mb-6 inline-flex items-center justify-center rounded-2xl border border-[var(--border-strong)] bg-[var(--surface)] px-4 py-3">
+        <BrandLogo variant="mark" className="h-11 w-auto" />
       </div>
       <p className="font-mono text-xs font-semibold tracking-[0.2em] text-[var(--accent-2)] uppercase">
         Error 404

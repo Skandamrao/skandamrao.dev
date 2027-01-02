@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { portfolioConfig } from "@/data/portfolio";
+import { EditorialShowcase } from "./EditorialShowcase";
 import { SectionHeading } from "./SectionHeading";
 
 export function Activities() {
@@ -11,7 +12,7 @@ export function Activities() {
         <SectionHeading
           eyebrow="05 / Leadership & Speaking"
           title="Beyond the classroom"
-          description="Coordinating technical initiatives, heading editorial teams, speaking at student workshops, and contributing to open source."
+          description="Coordinating technical initiatives, serving on the departmental magazine editorial board, speaking at student workshops, and contributing to open source."
         />
 
         <div className="mt-10 grid overflow-hidden rounded-lg border border-[var(--border)] bg-[var(--border)] gap-px lg:grid-cols-2">
@@ -52,6 +53,8 @@ export function Activities() {
             </motion.article>
           ))}
         </div>
+
+        <EditorialShowcase />
       </div>
     </section>
   );

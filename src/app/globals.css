@@ -93,6 +93,20 @@ body {
   opacity: 0.95;
 }
 
+/* Theme-switched SKMR personal brand logo (zero hydration flash) */
+.brand-light-only {
+  display: none;
+}
+.brand-dark-only {
+  display: block;
+}
+[data-theme="light"] .brand-dark-only {
+  display: none;
+}
+[data-theme="light"] .brand-light-only {
+  display: block;
+}
+
 /* Subtle architectural grid faded smoothly into the background */
 .bg-arch-grid {
   background-image:

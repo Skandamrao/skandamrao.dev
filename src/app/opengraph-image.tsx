@@ -1,10 +1,15 @@
+import { readFile } from "node:fs/promises";
+import { join } from "node:path";
 import { ImageResponse } from "next/og";
 
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 export const alt = "Skanda M Rao — AI/ML & Software Engineering Portfolio";
 
-export default function OpenGraphImage() {
+export default async function OpenGraphImage() {
+  const logoBuffer = await readFile(join(process.cwd(), "public/images/skmr-mark-dark.png"));
+  const logoDataUri = `data:image/png;base64,${logoBuffer.toString("base64")}`;
+
   return new ImageResponse(
     (
       <div
@@ -27,17 +32,22 @@ export default function OpenGraphImage() {
               display: "flex",
               alignItems: "center",
               justifyContent: "center",
-              width: 64,
-              height: 64,
-              borderRadius: 10,
-              border: "1.5px solid #3F3F46",
+              width: 68,
+              height: 68,
+              borderRadius: 12,
+              border: "1.5px solid #27272A",
               backgroundColor: "#111114",
-              fontSize: 20,
-              fontWeight: 700,
-              letterSpacing: 1,
+              padding: 10,
             }}
           >
-            SMR
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={logoDataUri}
+              alt="SKMR"
+              width={40}
+              height={48}
+              style={{ objectFit: "contain" }}
+            />
           </div>
           <div style={{ fontSize: 18, color: "#A1A1AA", letterSpacing: 2, textTransform: "uppercase" }}>
             Portfolio · 2026

@@ -1,7 +1,8 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Download, ExternalLink } from "lucide-react";
+import { ArrowUpRight, Download, ExternalLink } from "lucide-react";
+import Link from "next/link";
 import { portfolioConfig } from "@/data/portfolio";
 import { SectionHeading } from "./SectionHeading";
 
@@ -36,9 +37,20 @@ export function Certifications() {
                   {item.event}
                 </p>
               </div>
-              <p className="text-sm leading-relaxed text-[var(--muted)] md:col-span-7">
-                {item.description}
-              </p>
+              <div className="md:col-span-7">
+                <p className="text-sm leading-relaxed text-[var(--muted)]">
+                  {item.description}
+                </p>
+                {item.projectSlug ? (
+                  <Link
+                    href={`/projects/${item.projectSlug}`}
+                    className="mt-2 inline-flex items-center gap-1 font-mono text-[11px] font-medium text-[var(--accent-2)] transition-opacity hover:opacity-80"
+                  >
+                    Read case study
+                    <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
+                  </Link>
+                ) : null}
+              </div>
               <div className="md:col-span-1 md:text-right">
                 {item.highlight ? (
                   <span className="font-mono text-[10px] font-medium tracking-wider text-[var(--accent-2)] uppercase">

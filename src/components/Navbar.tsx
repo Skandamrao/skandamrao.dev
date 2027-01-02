@@ -4,6 +4,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { Menu, Search, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import { portfolioConfig } from "@/data/portfolio";
+import { BrandLogo } from "./BrandLogo";
 import { ThemeToggle } from "./ThemeToggle";
 
 const NAV_ITEMS = [
@@ -85,11 +86,9 @@ export function Navbar({ hasResume = false }: NavbarProps) {
             setActiveId("home");
             setMobileOpen(false);
           }}
-          className="inline-flex items-center gap-2.5 text-sm font-semibold tracking-tight text-[var(--text)]"
+          className="inline-flex items-center gap-2.5 text-sm font-semibold tracking-tight text-[var(--text)] transition-opacity hover:opacity-85"
         >
-          <span className="inline-flex h-7 w-7 items-center justify-center rounded-md border border-[var(--border-strong)] bg-[var(--surface)] font-mono text-[10px] font-semibold tracking-wider text-[var(--text)]">
-            {portfolioConfig.brand.monogram}
-          </span>
+          <BrandLogo variant="mark" className="h-7 w-auto" />
           <span className="hidden sm:inline">{portfolioConfig.brand.fullName}</span>
         </a>
 

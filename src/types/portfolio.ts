@@ -108,6 +108,7 @@ export interface AchievementItem {
   event: string;
   description: string;
   highlight?: string;
+  projectSlug?: string;
 }
 
 export interface SocialLinks {
